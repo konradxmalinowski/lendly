@@ -195,7 +195,7 @@ public class ListingService {
                 price, lat, lng, publicLat, publicLng);
     }
 
-    /** Moves the private handover point by a random 300–600 m so the public pin cannot reveal it. */
+    /** Moves the private handover point by a random 300-600 m so the public pin cannot reveal it. */
     private BigDecimal[] displace(BigDecimal lat, BigDecimal lng) {
         double distance = MIN_OFFSET_METERS + random.nextDouble() * (MAX_OFFSET_METERS - MIN_OFFSET_METERS);
         double bearing = random.nextDouble() * 2 * Math.PI;
