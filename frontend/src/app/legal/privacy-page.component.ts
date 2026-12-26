@@ -12,13 +12,13 @@ import { RouterLink } from '@angular/router';
       <p class="legal-date">Obowiązuje od 28&nbsp;października 2026&nbsp;r.</p>
       <p class="legal-lead">
         Lendly to niekomercyjny projekt demonstracyjny. Ta strona opisuje, jakie dane przetwarza serwis
-        https://lendly.com.pl, w jakim celu i komu mogą trafić.
+        https://lendly.example, w jakim celu i komu mogą trafić.
       </p>
 
       <h2>Administrator danych</h2>
       <p>
         Administratorem Twoich danych osobowych jest Konrad Malinowski, osoba fizyczna. W sprawach dotyczących danych
-        i zgłoszeń pisz na adres <a href="mailto:kontakt@lendly.com.pl">kontakt&#64;lendly.com.pl</a>.
+        i zgłoszeń pisz na adres <a href="mailto:kontakt@lendly.example">kontakt&#64;lendly.example</a>.
       </p>
 
       <h2>Jakie dane przetwarzamy i po co</h2>
@@ -173,7 +173,7 @@ import { RouterLink } from '@angular/router';
         pobierzesz też kopię swoich danych w pliku JSON (dostęp i przenoszenie danych) oraz sam usuniesz konto.
         Usunięcie jest ostateczne: ogłoszenia znikają z katalogu, otwarte rezerwacje zostają anulowane, a w zakończonych
         wypożyczeniach druga strona widzi „Usunięte konto”. Z pozostałych praw skorzystasz, pisząc na
-        <a href="mailto:kontakt@lendly.com.pl">kontakt&#64;lendly.com.pl</a>. Tam możesz też poprosić o pobranie
+        <a href="mailto:kontakt@lendly.example">kontakt&#64;lendly.example</a>. Tam możesz też poprosić o pobranie
         danych albo usunięcie konta, jeśli nie możesz zalogować się do profilu. Masz też prawo złożyć skargę do Prezesa Urzędu
         Ochrony Danych Osobowych (<a href="https://uodo.gov.pl" rel="noopener">uodo.gov.pl</a>).
       </p>
@@ -215,7 +215,7 @@ import { RouterLink } from '@angular/router';
         dostępne dla skryptów na stronie. Dokładny punkt odbioru nie jest publiczny, a zdjęcia tracą metadane aparatu.
         Ograniczamy liczbę prób logowania i innych żądań. Żaden serwis nie daje pełnej gwarancji, więc o podejrzeniu
         wycieku lub przejęcia konta napisz na
-        <a href="mailto:kontakt@lendly.com.pl">kontakt&#64;lendly.com.pl</a>.
+        <a href="mailto:kontakt@lendly.example">kontakt&#64;lendly.example</a>.
       </p>
 
       <h2>Zmiany polityki</h2>

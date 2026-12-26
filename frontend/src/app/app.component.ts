@@ -69,7 +69,7 @@ import { ThemeService } from './theme.service';
       <nav class="footer-links" aria-label="Informacje prawne i kontakt">
         <a routerLink="/privacy">Polityka prywatności</a>
         <a routerLink="/terms">Regulamin</a>
-        <a href="mailto:kontakt@lendly.com.pl">kontakt&#64;lendly.com.pl</a>
+        <a href="mailto:kontakt@lendly.example">kontakt&#64;lendly.example</a>
       </nav>
     </footer>
 

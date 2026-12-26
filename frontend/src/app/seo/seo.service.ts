@@ -2,7 +2,7 @@ import { DOCUMENT } from '@angular/common';
 import { Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 
-export const SITE_ORIGIN = 'https://lendly.com.pl';
+export const SITE_ORIGIN = 'https://lendly.example';
 export const SITE_NAME = 'Lendly';
 export const DEFAULT_IMAGE: SeoImage = { url: `${SITE_ORIGIN}/og-image.png`, width: 1200, height: 630, alt: 'Lendly: pożyczaj rzeczy od sąsiadów' };
 

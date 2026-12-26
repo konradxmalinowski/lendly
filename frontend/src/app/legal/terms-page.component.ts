@@ -11,7 +11,7 @@ import { RouterLink } from '@angular/router';
       <h1 id="terms-title" class="page-title">Regulamin</h1>
       <p class="legal-date">Obowiązuje od 28&nbsp;października 2026&nbsp;r.</p>
       <p class="legal-lead">
-        Ten regulamin określa zasady korzystania z serwisu https://lendly.com.pl. Zakładając konto, akceptujesz go.
+        Ten regulamin określa zasady korzystania z serwisu https://lendly.example. Zakładając konto, akceptujesz go.
       </p>
 
       <h2>Czym jest Lendly</h2>
@@ -28,7 +28,7 @@ import { RouterLink } from '@angular/router';
       <ul>
         <li>Podajesz prawdziwą nazwę i własny adres e-mail, który potwierdzasz kodem.</li>
         <li>Nie udostępniasz nikomu hasła i odpowiadasz za działania na swoim koncie.</li>
-        <li>O podejrzeniu przejęcia konta napisz na <a href="mailto:kontakt@lendly.com.pl">kontakt&#64;lendly.com.pl</a>.</li>
+        <li>O podejrzeniu przejęcia konta napisz na <a href="mailto:kontakt@lendly.example">kontakt&#64;lendly.example</a>.</li>
         <li>Rejestracja może być czasowo wyłączona.</li>
         <li>Konto możesz usunąć, pisząc na adres kontaktowy. Zasady dotyczące danych opisuje <a routerLink="/privacy">Polityka prywatności</a>.</li>
       </ul>
@@ -79,7 +79,7 @@ import { RouterLink } from '@angular/router';
         Każdy zalogowany użytkownik może zgłosić ogłoszenie lub konto. Moderatorzy rozpatrują zgłoszenia i mogą ukryć
         ogłoszenie albo zawiesić konto, gdy naruszono Regulamin lub prawo albo gdy jest uzasadnione podejrzenie
         nadużycia. Jeśli uważasz, że decyzja była błędna, napisz na
-        <a href="mailto:kontakt@lendly.com.pl">kontakt&#64;lendly.com.pl</a>. Sprawdzimy ją ponownie.
+        <a href="mailto:kontakt@lendly.example">kontakt&#64;lendly.example</a>. Sprawdzimy ją ponownie.
       </p>
 
       <h2>Odpowiedzialność</h2>
@@ -97,7 +97,7 @@ import { RouterLink } from '@angular/router';
       <h2>Reklamacje i kontakt</h2>
       <p>
         Uwagi, reklamacje i zgłoszenia nadużyć wysyłaj na
-        <a href="mailto:kontakt@lendly.com.pl">kontakt&#64;lendly.com.pl</a>. Odpowiemy bez zbędnej zwłoki. Konsument
+        <a href="mailto:kontakt@lendly.example">kontakt&#64;lendly.example</a>. Odpowiemy bez zbędnej zwłoki. Konsument
         może też skorzystać z pozasądowych sposobów rozpatrywania sporów.
       </p>
 

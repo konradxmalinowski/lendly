@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lendly.com.pl/</loc>
+    <loc>https://lendly.example/</loc>
   </url>
   <url>
-    <loc>https://lendly.com.pl/items</loc>
+    <loc>https://lendly.example/items</loc>
   </url>
   <url>
-    <loc>https://lendly.com.pl/privacy</loc>
+    <loc>https://lendly.example/privacy</loc>
   </url>
   <url>
-    <loc>https://lendly.com.pl/terms</loc>
+    <loc>https://lendly.example/terms</loc>
   </url>
 </urlset>
